@@ -22,6 +22,7 @@ interface PlanDisplayProps {
     }
     created_at: string
     children: {
+      id: string
       name: string
       age: number
       grade: string
